@@ -1,0 +1,17 @@
+/Users/parnianrafei/RiderProjects/GathernessProject/DataBaseConnection/bin/Debug/net9.0/DataBaseConnection.deps.json
+/Users/parnianrafei/RiderProjects/GathernessProject/DataBaseConnection/bin/Debug/net9.0/DataBaseConnection.runtimeconfig.json
+/Users/parnianrafei/RiderProjects/GathernessProject/DataBaseConnection/bin/Debug/net9.0/DataBaseConnection.dll
+/Users/parnianrafei/RiderProjects/GathernessProject/DataBaseConnection/bin/Debug/net9.0/DataBaseConnection.pdb
+/Users/parnianrafei/RiderProjects/GathernessProject/DataBaseConnection/bin/Debug/net9.0/GathernessProject_AppCore.dll
+/Users/parnianrafei/RiderProjects/GathernessProject/DataBaseConnection/bin/Debug/net9.0/GathernessProject_AppCore.pdb
+/Users/parnianrafei/RiderProjects/GathernessProject/DataBaseConnection/obj/Debug/net9.0/DataBaseConnection.csproj.AssemblyReference.cache
+/Users/parnianrafei/RiderProjects/GathernessProject/DataBaseConnection/obj/Debug/net9.0/DataBaseConnection.GeneratedMSBuildEditorConfig.editorconfig
+/Users/parnianrafei/RiderProjects/GathernessProject/DataBaseConnection/obj/Debug/net9.0/DataBaseConnection.AssemblyInfoInputs.cache
+/Users/parnianrafei/RiderProjects/GathernessProject/DataBaseConnection/obj/Debug/net9.0/DataBaseConnection.AssemblyInfo.cs
+/Users/parnianrafei/RiderProjects/GathernessProject/DataBaseConnection/obj/Debug/net9.0/DataBaseConnection.csproj.CoreCompileInputs.cache
+/Users/parnianrafei/RiderProjects/GathernessProject/DataBaseConnection/obj/Debug/net9.0/DataBase.3002A97F.Up2Date
+/Users/parnianrafei/RiderProjects/GathernessProject/DataBaseConnection/obj/Debug/net9.0/DataBaseConnection.dll
+/Users/parnianrafei/RiderProjects/GathernessProject/DataBaseConnection/obj/Debug/net9.0/refint/DataBaseConnection.dll
+/Users/parnianrafei/RiderProjects/GathernessProject/DataBaseConnection/obj/Debug/net9.0/DataBaseConnection.pdb
+/Users/parnianrafei/RiderProjects/GathernessProject/DataBaseConnection/obj/Debug/net9.0/DataBaseConnection.genruntimeconfig.cache
+/Users/parnianrafei/RiderProjects/GathernessProject/DataBaseConnection/obj/Debug/net9.0/ref/DataBaseConnection.dll

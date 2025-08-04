@@ -1,0 +1,17 @@
+/Users/parnianrafei/RiderProjects/GathernessProject/Gatherness_Service/obj/Debug/net9.0/Gatherness_Service.csproj.AssemblyReference.cache
+/Users/parnianrafei/RiderProjects/GathernessProject/Gatherness_Service/obj/Debug/net9.0/Gatherness_Service.GeneratedMSBuildEditorConfig.editorconfig
+/Users/parnianrafei/RiderProjects/GathernessProject/Gatherness_Service/obj/Debug/net9.0/Gatherness_Service.AssemblyInfoInputs.cache
+/Users/parnianrafei/RiderProjects/GathernessProject/Gatherness_Service/obj/Debug/net9.0/Gatherness_Service.AssemblyInfo.cs
+/Users/parnianrafei/RiderProjects/GathernessProject/Gatherness_Service/obj/Debug/net9.0/Gatherness_Service.csproj.CoreCompileInputs.cache
+/Users/parnianrafei/RiderProjects/GathernessProject/Gatherness_Service/bin/Debug/net9.0/Gatherness_Service.deps.json
+/Users/parnianrafei/RiderProjects/GathernessProject/Gatherness_Service/bin/Debug/net9.0/Gatherness_Service.dll
+/Users/parnianrafei/RiderProjects/GathernessProject/Gatherness_Service/bin/Debug/net9.0/Gatherness_Service.pdb
+/Users/parnianrafei/RiderProjects/GathernessProject/Gatherness_Service/bin/Debug/net9.0/Contracts.dll
+/Users/parnianrafei/RiderProjects/GathernessProject/Gatherness_Service/bin/Debug/net9.0/GathernessProject_AppCore.dll
+/Users/parnianrafei/RiderProjects/GathernessProject/Gatherness_Service/bin/Debug/net9.0/Contracts.pdb
+/Users/parnianrafei/RiderProjects/GathernessProject/Gatherness_Service/bin/Debug/net9.0/GathernessProject_AppCore.pdb
+/Users/parnianrafei/RiderProjects/GathernessProject/Gatherness_Service/obj/Debug/net9.0/Gatherne.D0F1928F.Up2Date
+/Users/parnianrafei/RiderProjects/GathernessProject/Gatherness_Service/obj/Debug/net9.0/Gatherness_Service.dll
+/Users/parnianrafei/RiderProjects/GathernessProject/Gatherness_Service/obj/Debug/net9.0/refint/Gatherness_Service.dll
+/Users/parnianrafei/RiderProjects/GathernessProject/Gatherness_Service/obj/Debug/net9.0/Gatherness_Service.pdb
+/Users/parnianrafei/RiderProjects/GathernessProject/Gatherness_Service/obj/Debug/net9.0/ref/Gatherness_Service.dll

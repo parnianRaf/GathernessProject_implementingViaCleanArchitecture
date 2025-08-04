@@ -1,0 +1,15 @@
+/Users/parnianrafei/RiderProjects/GathernessProject/Contracts/bin/Debug/net9.0/Contracts.deps.json
+/Users/parnianrafei/RiderProjects/GathernessProject/Contracts/bin/Debug/net9.0/Contracts.dll
+/Users/parnianrafei/RiderProjects/GathernessProject/Contracts/bin/Debug/net9.0/Contracts.pdb
+/Users/parnianrafei/RiderProjects/GathernessProject/Contracts/bin/Debug/net9.0/GathernessProject_AppCore.dll
+/Users/parnianrafei/RiderProjects/GathernessProject/Contracts/bin/Debug/net9.0/GathernessProject_AppCore.pdb
+/Users/parnianrafei/RiderProjects/GathernessProject/Contracts/obj/Debug/net9.0/Contracts.csproj.AssemblyReference.cache
+/Users/parnianrafei/RiderProjects/GathernessProject/Contracts/obj/Debug/net9.0/Contracts.GeneratedMSBuildEditorConfig.editorconfig
+/Users/parnianrafei/RiderProjects/GathernessProject/Contracts/obj/Debug/net9.0/Contracts.AssemblyInfoInputs.cache
+/Users/parnianrafei/RiderProjects/GathernessProject/Contracts/obj/Debug/net9.0/Contracts.AssemblyInfo.cs
+/Users/parnianrafei/RiderProjects/GathernessProject/Contracts/obj/Debug/net9.0/Contracts.csproj.CoreCompileInputs.cache
+/Users/parnianrafei/RiderProjects/GathernessProject/Contracts/obj/Debug/net9.0/Contracts.csproj.Up2Date
+/Users/parnianrafei/RiderProjects/GathernessProject/Contracts/obj/Debug/net9.0/Contracts.dll
+/Users/parnianrafei/RiderProjects/GathernessProject/Contracts/obj/Debug/net9.0/refint/Contracts.dll
+/Users/parnianrafei/RiderProjects/GathernessProject/Contracts/obj/Debug/net9.0/Contracts.pdb
+/Users/parnianrafei/RiderProjects/GathernessProject/Contracts/obj/Debug/net9.0/ref/Contracts.dll
