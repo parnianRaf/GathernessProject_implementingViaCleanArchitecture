@@ -17,5 +17,14 @@ public class Attendee : BaseClass
     }
     public virtual Member Member { get; private set; }
     public virtual Gathering Gathering { get; private set; }
+
+    public static Attendee Create(Member member, Gathering gathering)
+    {
+        return new Attendee()
+        {
+            Member = member,
+            Gathering = gathering,
+        };
+    }
     
 }

@@ -33,9 +33,6 @@ public class Member:BaseClass
          _gatherings.Add(gathering);
     }
 
-    public void ResponceToInvitation(Invitation invitation , InvitationType invitationType)
-    {
-       invitation.InvitationType = invitationType;
-    }
+
     #endregion
 }
