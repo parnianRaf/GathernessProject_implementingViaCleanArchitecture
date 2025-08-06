@@ -20,10 +20,14 @@
         <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
       </PackageReference>
       <PackageReference Include="Newtonsoft.Json" Version="13.0.4-beta1" />
+      <PackageReference Include="Swashbuckle.AspNetCore.Swagger" Version="9.0.3" />
+      <PackageReference Include="Swashbuckle.AspNetCore.SwaggerUI" Version="9.0.3" />
     </ItemGroup>
 
     <ItemGroup>
       <ProjectReference Include="..\Contracts\Contracts.csproj" />
+      <ProjectReference Include="..\Gatherness_Reppoository\Gatherness_Reppoository.csproj" />
+      <ProjectReference Include="..\Gatherness_Service\Gatherness_Service.csproj" />
     </ItemGroup>
 
 </Project>

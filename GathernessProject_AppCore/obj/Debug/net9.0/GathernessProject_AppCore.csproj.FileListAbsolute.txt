@@ -9,3 +9,4 @@
 /Users/parnianrafei/RiderProjects/GathernessProject/GathernessProject_AppCore/obj/Debug/net9.0/refint/GathernessProject_AppCore.dll
 /Users/parnianrafei/RiderProjects/GathernessProject/GathernessProject_AppCore/obj/Debug/net9.0/GathernessProject_AppCore.pdb
 /Users/parnianrafei/RiderProjects/GathernessProject/GathernessProject_AppCore/obj/Debug/net9.0/ref/GathernessProject_AppCore.dll
+/Users/parnianrafei/RiderProjects/GathernessProject/GathernessProject_AppCore/obj/Debug/net9.0/GathernessProject_AppCore.sourcelink.json

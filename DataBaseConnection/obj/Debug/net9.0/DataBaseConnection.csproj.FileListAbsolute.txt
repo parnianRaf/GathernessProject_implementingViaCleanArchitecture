@@ -15,3 +15,4 @@
 /Users/parnianrafei/RiderProjects/GathernessProject/DataBaseConnection/obj/Debug/net9.0/DataBaseConnection.pdb
 /Users/parnianrafei/RiderProjects/GathernessProject/DataBaseConnection/obj/Debug/net9.0/DataBaseConnection.genruntimeconfig.cache
 /Users/parnianrafei/RiderProjects/GathernessProject/DataBaseConnection/obj/Debug/net9.0/ref/DataBaseConnection.dll
+/Users/parnianrafei/RiderProjects/GathernessProject/DataBaseConnection/obj/Debug/net9.0/DataBaseConnection.sourcelink.json

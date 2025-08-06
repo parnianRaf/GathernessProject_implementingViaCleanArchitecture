@@ -17,3 +17,4 @@
 /Users/parnianrafei/RiderProjects/GathernessProject/Gatherness_Reppoository/obj/Debug/net9.0/refint/Gatherness_Reppoository.dll
 /Users/parnianrafei/RiderProjects/GathernessProject/Gatherness_Reppoository/obj/Debug/net9.0/Gatherness_Reppoository.pdb
 /Users/parnianrafei/RiderProjects/GathernessProject/Gatherness_Reppoository/obj/Debug/net9.0/ref/Gatherness_Reppoository.dll
+/Users/parnianrafei/RiderProjects/GathernessProject/Gatherness_Reppoository/obj/Debug/net9.0/Gatherness_Reppoository.sourcelink.json

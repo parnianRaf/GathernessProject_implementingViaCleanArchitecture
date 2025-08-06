@@ -15,3 +15,4 @@
 /Users/parnianrafei/RiderProjects/GathernessProject/Gatherness_Service/obj/Debug/net9.0/refint/Gatherness_Service.dll
 /Users/parnianrafei/RiderProjects/GathernessProject/Gatherness_Service/obj/Debug/net9.0/Gatherness_Service.pdb
 /Users/parnianrafei/RiderProjects/GathernessProject/Gatherness_Service/obj/Debug/net9.0/ref/Gatherness_Service.dll
+/Users/parnianrafei/RiderProjects/GathernessProject/Gatherness_Service/obj/Debug/net9.0/Gatherness_Service.sourcelink.json

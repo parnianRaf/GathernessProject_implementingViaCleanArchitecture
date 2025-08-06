@@ -68,6 +68,92 @@
         }
       }
     },
+    "/Users/parnianrafei/RiderProjects/GathernessProject/DataBaseConnection/DataBaseConnection.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/parnianrafei/RiderProjects/GathernessProject/DataBaseConnection/DataBaseConnection.csproj",
+        "projectName": "DataBaseConnection",
+        "projectPath": "/Users/parnianrafei/RiderProjects/GathernessProject/DataBaseConnection/DataBaseConnection.csproj",
+        "packagesPath": "/Users/parnianrafei/.nuget/packages/",
+        "outputPath": "/Users/parnianrafei/RiderProjects/GathernessProject/DataBaseConnection/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/parnianrafei/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "/usr/local/share/dotnet/library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "/Users/parnianrafei/RiderProjects/GathernessProject/GathernessProject_AppCore/GathernessProject_AppCore.csproj": {
+                "projectPath": "/Users/parnianrafei/RiderProjects/GathernessProject/GathernessProject_AppCore/GathernessProject_AppCore.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[9.0.0, )"
+            },
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.0, )"
+            },
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[9.0.0, )"
+            },
+            "Microsoft.EntityFrameworkCore.Tools": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.303/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
     "/Users/parnianrafei/RiderProjects/GathernessProject/GathernessProject/GathernessProject.csproj": {
       "version": "1.0.0",
       "restore": {
@@ -93,6 +179,12 @@
             "projectReferences": {
               "/Users/parnianrafei/RiderProjects/GathernessProject/Contracts/Contracts.csproj": {
                 "projectPath": "/Users/parnianrafei/RiderProjects/GathernessProject/Contracts/Contracts.csproj"
+              },
+              "/Users/parnianrafei/RiderProjects/GathernessProject/Gatherness_Reppoository/Gatherness_Reppoository.csproj": {
+                "projectPath": "/Users/parnianrafei/RiderProjects/GathernessProject/Gatherness_Reppoository/Gatherness_Reppoository.csproj"
+              },
+              "/Users/parnianrafei/RiderProjects/GathernessProject/Gatherness_Service/Gatherness_Service.csproj": {
+                "projectPath": "/Users/parnianrafei/RiderProjects/GathernessProject/Gatherness_Service/Gatherness_Service.csproj"
               }
             }
           }
@@ -148,6 +240,14 @@
             "Newtonsoft.Json": {
               "target": "Package",
               "version": "[13.0.4-beta1, )"
+            },
+            "Swashbuckle.AspNetCore.Swagger": {
+              "target": "Package",
+              "version": "[9.0.3, )"
+            },
+            "Swashbuckle.AspNetCore.SwaggerUI": {
+              "target": "Package",
+              "version": "[9.0.3, )"
             }
           },
           "imports": [
@@ -219,6 +319,143 @@
       "frameworks": {
         "net9.0": {
           "targetAlias": "net9.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.303/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/parnianrafei/RiderProjects/GathernessProject/Gatherness_Reppoository/Gatherness_Reppoository.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/parnianrafei/RiderProjects/GathernessProject/Gatherness_Reppoository/Gatherness_Reppoository.csproj",
+        "projectName": "Gatherness_Reppoository",
+        "projectPath": "/Users/parnianrafei/RiderProjects/GathernessProject/Gatherness_Reppoository/Gatherness_Reppoository.csproj",
+        "packagesPath": "/Users/parnianrafei/.nuget/packages/",
+        "outputPath": "/Users/parnianrafei/RiderProjects/GathernessProject/Gatherness_Reppoository/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/parnianrafei/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "/usr/local/share/dotnet/library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "/Users/parnianrafei/RiderProjects/GathernessProject/Contracts/Contracts.csproj": {
+                "projectPath": "/Users/parnianrafei/RiderProjects/GathernessProject/Contracts/Contracts.csproj"
+              },
+              "/Users/parnianrafei/RiderProjects/GathernessProject/DataBaseConnection/DataBaseConnection.csproj": {
+                "projectPath": "/Users/parnianrafei/RiderProjects/GathernessProject/DataBaseConnection/DataBaseConnection.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.303/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/parnianrafei/RiderProjects/GathernessProject/Gatherness_Service/Gatherness_Service.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/parnianrafei/RiderProjects/GathernessProject/Gatherness_Service/Gatherness_Service.csproj",
+        "projectName": "Gatherness_Service",
+        "projectPath": "/Users/parnianrafei/RiderProjects/GathernessProject/Gatherness_Service/Gatherness_Service.csproj",
+        "packagesPath": "/Users/parnianrafei/.nuget/packages/",
+        "outputPath": "/Users/parnianrafei/RiderProjects/GathernessProject/Gatherness_Service/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/parnianrafei/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "/usr/local/share/dotnet/library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "/Users/parnianrafei/RiderProjects/GathernessProject/Contracts/Contracts.csproj": {
+                "projectPath": "/Users/parnianrafei/RiderProjects/GathernessProject/Contracts/Contracts.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "MediatR": {
+              "target": "Package",
+              "version": "[13.0.0, )"
+            }
+          },
           "imports": [
             "net461",
             "net462",
